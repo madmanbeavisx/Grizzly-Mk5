@@ -1,0 +1,25 @@
+{
+  "id": "677c9d5ecdee47b41baa92ac",
+  "cloneFrom": "56d5a661d2720bd8418b456b",
+  "parent": "55818ac54bdc2d5b648b456e",
+  "internalName": "grizzly_frontsight_red",
+  "locales": {
+    "en": {
+      "name": "LAR Grizzly Front Pistol Sight (Red)",
+      "shortName": "LAR Grizzly",
+      "description": "Tritium front pistol sight for the LAR Grizzly Win Mag .50 Action Express pistol."
+    }
+  },
+  "handbook": {
+    "categoryId": "5b5f746686f77447ec5d7708",
+    "priceRoubles": 650
+  },
+  "fleaPriceRoubles": 1020,
+  "overrideProperties": {
+    "Prefab": {
+      "path": "weapongrizzly/grizzly_frontsight_red.bundle",
+      "rcid": ""
+    },
+    "ExaminedByDefault": true
+  }
+}

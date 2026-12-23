@@ -1,0 +1,92 @@
+{
+  "id": "677c9c6fe5cf70ff4c9e1338",
+  "cloneFrom": "5f3e7823ddc4f03b010e2045",
+  "parent": "55818a304bdc2db5418b457d",
+  "internalName": "grizzly_receiver_blk",
+  "locales": {
+    "en": {
+      "name": "LAR Grizzly Win Mag Pistol Slide",
+      "shortName": "LAR Grizzly",
+      "description": "Standard pistol slide for the LAR Grizzly Win Mag .50 Action Express pistol."
+    }
+  },
+  "handbook": {
+    "categoryId": "5b5f764186f77447ec5d7714",
+    "priceRoubles": 7040
+  },
+  "fleaPriceRoubles": 12000,
+  "overrideProperties": {
+    "Prefab": {
+      "path": "weapongrizzly/grizzly_receiver_blk.bundle",
+      "rcid": ""
+    },
+    "Weight": 0.48,
+    "Slots": [
+      {
+        "_id": "677c9c6c005391d098a2931a",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_front",
+        "_parent": "677c9c6fe5cf70ff4c9e1338",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "677c9d30ca0b19fe954b4ed2",
+                "677c9d5ecdee47b41baa92ac",
+                "677c9d4ee9edb9191668af01"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false,
+        "_isPlateSlot": false,
+        "_isPatronSlot": false
+      },
+      {
+        "_id": "677c9c7ae62de6a27225134d",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_rear",
+        "_parent": "677c9c6fe5cf70ff4c9e1338",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "677ca78263bc534f0b830a42",
+                "677c9e554dde113597355fad",
+                "677c9e4595c08963e941a146"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false,
+        "_isPlateSlot": false,
+        "_isPatronSlot": false
+      },
+      {
+        "_id": "677ca25c20c1649282929535",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_muzzle",
+        "_parent": "677c9c6fe5cf70ff4c9e1338",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "677ca2211cbf2a608adfc741"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false,
+        "_isPlateSlot": false,
+        "_isPatronSlot": false
+      }
+    ],
+    "ExaminedByDefault": true
+  }
+}

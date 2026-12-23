@@ -1,0 +1,374 @@
+{
+  "offers": [
+    {
+      "offerId": "6763d0e907f666cc0bf121ac",
+      "item": "677c9a47baecf3c4b2453365",
+      "loyaltyLevel": 2,
+      "dollars": 700,
+      "stock": 6,
+      "parts": [
+        {
+          "id": "389acff95aab5e491d6ab5a9",
+          "tpl": "677c9c0cb4a2eed292d7cada",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_barrel"
+        },
+        {
+          "id": "30f621b18908e4a9cf122a00",
+          "tpl": "677c9c6fe5cf70ff4c9e1338",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_reciever"
+        },
+        {
+          "id": "95cea04c0271390f6854e1d0",
+          "tpl": "677ca12f7599509c79311ade",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_pistol_grip"
+        },
+        {
+          "id": "c70cb55b396934c6198e6621",
+          "tpl": "677ca700833bedda3926e5c4",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_magazine"
+        },
+        {
+          "id": "53579e6c66bf9725de8c707f",
+          "tpl": "677c9eccdfcac18ddc7c6b5b",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_trigger"
+        },
+        {
+          "id": "6d0710d24cf13943017918d8",
+          "tpl": "677c9e9d8949d89b64a3baa5",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_hammer"
+        },
+        {
+          "id": "77cb9a08c61913ebbdb877cc",
+          "tpl": "677c9e6dc4018154af5b0599",
+          "parentId": "6763d0e907f666cc0bf121ac",
+          "slotId": "mod_catch"
+        },
+        {
+          "id": "3713043fecef6b380922bc1f",
+          "tpl": "677c9d4ee9edb9191668af01",
+          "parentId": "30f621b18908e4a9cf122a00",
+          "slotId": "mod_sight_front"
+        },
+        {
+          "id": "689012f581cb3f05c479e1e5",
+          "tpl": "677c9e554dde113597355fad",
+          "parentId": "30f621b18908e4a9cf122a00",
+          "slotId": "mod_sight_rear"
+        }
+      ]
+    },
+    {
+      "offerId": "9df2cc7f85df0038c691b26c",
+      "item": "677ca334da2787e0538c882d",
+      "loyaltyLevel": 2,
+      "dollars": 700,
+      "stock": 6,
+      "parts": [
+        {
+          "id": "13cd42cc3d4c135bd5a9eb75",
+          "tpl": "677c9c0cb4a2eed292d7cada",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_barrel"
+        },
+        {
+          "id": "7323cdf285efac19e4ddbd44",
+          "tpl": "677c9fd38e377bba81c0760f",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_reciever"
+        },
+        {
+          "id": "74570285320f78e4bad97933",
+          "tpl": "67868f356f3797e70074d898",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_pistol_grip"
+        },
+        {
+          "id": "a1ee7bd0bd8c1d293beb23fc",
+          "tpl": "677c9e00a9432b8c3a019a15",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_magazine"
+        },
+        {
+          "id": "4ac6100037919669bac8a979",
+          "tpl": "677c9eccdfcac18ddc7c6b5b",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_trigger"
+        },
+        {
+          "id": "11ba4393a86b47a7b364bbae",
+          "tpl": "677c9e9d8949d89b64a3baa5",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_hammer"
+        },
+        {
+          "id": "35ae72ff3b39bef791f06cc1",
+          "tpl": "677c9e6dc4018154af5b0599",
+          "parentId": "9df2cc7f85df0038c691b26c",
+          "slotId": "mod_catch"
+        },
+        {
+          "id": "8b2f696b08319c3472be1b68",
+          "tpl": "677c9d4ee9edb9191668af01",
+          "parentId": "7323cdf285efac19e4ddbd44",
+          "slotId": "mod_sight_front"
+        },
+        {
+          "id": "3e5d9ae3dbf35e08c3a58c7b",
+          "tpl": "677c9e554dde113597355fad",
+          "parentId": "7323cdf285efac19e4ddbd44",
+          "slotId": "mod_sight_rear"
+        }
+      ]
+    },
+    {
+      "offerId": "675dda3b39c7bca41d075cd4",
+      "item": "677ca3e62e9e964a11a55d8e",
+      "loyaltyLevel": 2,
+      "dollars": 700,
+      "stock": 6,
+      "parts": [
+        {
+          "id": "0a09784d4788869b09f45ea4",
+          "tpl": "677c9c3105cb23362086eee2",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_barrel"
+        },
+        {
+          "id": "a898ada7f2ac939894743be7",
+          "tpl": "677c9ff40e9b640153417d1a",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_reciever"
+        },
+        {
+          "id": "985f159daec98bd90344a504",
+          "tpl": "677ca165c546ba3e77379706",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_pistol_grip"
+        },
+        {
+          "id": "535b486ba45183e5a9810950",
+          "tpl": "677ca700833bedda3926e5c4",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_magazine"
+        },
+        {
+          "id": "04bc88235adad2a4c5ff1430",
+          "tpl": "677c9eccdfcac18ddc7c6b5b",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_trigger"
+        },
+        {
+          "id": "01521e3fbe62063f7d421e66",
+          "tpl": "677c9e9d8949d89b64a3baa5",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_hammer"
+        },
+        {
+          "id": "95560e3d0dc72d4a210d758f",
+          "tpl": "677c9e6dc4018154af5b0599",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_catch"
+        },
+        {
+          "id": "086449155944cfb11fb7512d",
+          "tpl": "677ca5064c772ce35dfdbc80",
+          "parentId": "675dda3b39c7bca41d075cd4",
+          "slotId": "mod_mount_000"
+        },
+        {
+          "id": "c9ffa678752c5eddd8f32e43",
+          "tpl": "677c9d4ee9edb9191668af01",
+          "parentId": "a898ada7f2ac939894743be7",
+          "slotId": "mod_sight_front"
+        },
+        {
+          "id": "cc49d3892551e447d8052716",
+          "tpl": "677c9e554dde113597355fad",
+          "parentId": "a898ada7f2ac939894743be7",
+          "slotId": "mod_sight_rear"
+        }
+      ]
+    },
+    {
+      "offerId": "96ba42640c060d4bba3a425c",
+      "item": "677ca700833bedda3926e5c4",
+      "loyaltyLevel": 2,
+      "dollars": 16,
+      "stock": 20
+    },
+    {
+      "offerId": "df421a9f130b0ffc27431154",
+      "item": "677c9e00a9432b8c3a019a15",
+      "loyaltyLevel": 2,
+      "dollars": 16,
+      "stock": 20
+    },
+    {
+      "offerId": "c106f4c860e9decb3a33fed0",
+      "item": "677c9c0cb4a2eed292d7cada",
+      "loyaltyLevel": 2,
+      "dollars": 27,
+      "stock": 20
+    },
+    {
+      "offerId": "7e262673913c5471d31f3634",
+      "item": "677c9c38e92069ca8c68b6e1",
+      "loyaltyLevel": 2,
+      "dollars": 27,
+      "stock": 20
+    },
+    {
+      "offerId": "8cf73a696fd695af72f977b4",
+      "item": "677c9c1b5841775a87375607",
+      "loyaltyLevel": 2,
+      "dollars": 41,
+      "stock": 20
+    },
+    {
+      "offerId": "535ca8bd7ca99bd4ce5f22cc",
+      "item": "677c9c3105cb23362086eee2",
+      "loyaltyLevel": 2,
+      "dollars": 43,
+      "stock": 20
+    },
+    {
+      "offerId": "7dc32973190709edd2043ec9",
+      "item": "677c9c6fe5cf70ff4c9e1338",
+      "loyaltyLevel": 2,
+      "dollars": 51,
+      "stock": 20
+    },
+    {
+      "offerId": "82b2ca89ab9a5bf836eceef8",
+      "item": "677c9fd38e377bba81c0760f",
+      "loyaltyLevel": 2,
+      "dollars": 51,
+      "stock": 20
+    },
+    {
+      "offerId": "654bdb6afc20a5d4102e956e",
+      "item": "677c9ff40e9b640153417d1a",
+      "loyaltyLevel": 2,
+      "dollars": 61,
+      "stock": 20
+    },
+    {
+      "offerId": "aceabd77a3db212d2f969008",
+      "item": "677ca12f7599509c79311ade",
+      "loyaltyLevel": 2,
+      "dollars": 19,
+      "stock": 20
+    },
+    {
+      "offerId": "e2c33925580f4883c622a979",
+      "item": "67868f356f3797e70074d898",
+      "loyaltyLevel": 2,
+      "dollars": 19,
+      "stock": 20
+    },
+    {
+      "offerId": "5c903e81fdb4f74df55eb07e",
+      "item": "67868f05ddcab8166d4e7a31",
+      "loyaltyLevel": 2,
+      "dollars": 19,
+      "stock": 20
+    },
+    {
+      "offerId": "731632d6cf32720b81518ab9",
+      "item": "677ca165c546ba3e77379706",
+      "loyaltyLevel": 2,
+      "dollars": 29,
+      "stock": 20
+    },
+    {
+      "offerId": "f948983029b2063d7ce74a81",
+      "item": "677c9d4ee9edb9191668af01",
+      "loyaltyLevel": 2,
+      "dollars": 4,
+      "stock": 20
+    },
+    {
+      "offerId": "8cd38766f7adad32d184c819",
+      "item": "677c9d30ca0b19fe954b4ed2",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "6b2de4245bdb6a1f1c990d19",
+      "item": "677c9d5ecdee47b41baa92ac",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "d0dddae9fdb19cce7490b4d4",
+      "item": "677c9e554dde113597355fad",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "61be9bca437d9bca66a83ac2",
+      "item": "677ca78263bc534f0b830a42",
+      "loyaltyLevel": 2,
+      "dollars": 6,
+      "stock": 20
+    },
+    {
+      "offerId": "0aaace3bb1613758c119c082",
+      "item": "677c9e4595c08963e941a146",
+      "loyaltyLevel": 2,
+      "dollars": 6,
+      "stock": 20
+    },
+    {
+      "offerId": "c32e92b961dcc2e202ea8129",
+      "item": "677c9eccdfcac18ddc7c6b5b",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "e6783014dbeca81ea0968a64",
+      "item": "677c9e9d8949d89b64a3baa5",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "eadca39fdcd14a41fda66fee",
+      "item": "677c9e6dc4018154af5b0599",
+      "loyaltyLevel": 2,
+      "dollars": 5,
+      "stock": 20
+    },
+    {
+      "offerId": "4251e7f29e09a41737954ab7",
+      "item": "677ca5064c772ce35dfdbc80",
+      "loyaltyLevel": 2,
+      "dollars": 19,
+      "stock": 20
+    },
+    {
+      "offerId": "dbf25a8cb8c8aa5284e1e6b8",
+      "item": "677ca2211cbf2a608adfc741",
+      "loyaltyLevel": 2,
+      "dollars": 48,
+      "stock": 20
+    },
+    {
+      "offerId": "44b4ad0d44bc4eae19fcdc50",
+      "item": "677ca04bc5fcd4555728b18c",
+      "loyaltyLevel": 3,
+      "dollars": 286,
+      "stock": 20
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "677c9eccdfcac18ddc7c6b5b",
+  "cloneFrom": "5f3e772a670e2a7b01739a52",
+  "parent": "5a74651486f7744e73386dd1",
+  "internalName": "grizzly_trigger",
+  "locales": {
+    "en": {
+      "name": "LAR Grizzly Win Mag Trigger",
+      "shortName": "LAR Grizzly",
+      "description": "Standard trigger for the LAR Grizzly Win Mag .50 Action Express pistol."
+    }
+  },
+  "handbook": {
+    "categoryId": "5b5f74cc86f77447ec5d770a",
+    "priceRoubles": 600
+  },
+  "fleaPriceRoubles": 990,
+  "overrideProperties": {
+    "Prefab": {
+      "path": "weapongrizzly/grizzly_trigger.bundle",
+      "rcid": ""
+    },
+    "ExaminedByDefault": true
+  }
+}

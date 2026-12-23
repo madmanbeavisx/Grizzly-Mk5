@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Set your SPT 5.0 folder here or with: dotnet build src/server -c Release -p:SptInstallDir=H:\SPT5 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>3.0.0</Version>
+    <!-- No commit ID in the DLL, so the same source always gives the same file. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SptInstallDir Condition="'$(SptInstallDir)' == ''">H:\SPT5</SptInstallDir>
+    <SptServerDir>$(SptInstallDir)\SPT_Runtime</SptServerDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SPTarkov.Server.Core" HintPath="$(SptServerDir)\SPTarkov.Server.Core.dll" Private="false" />
+    <Reference Include="SPTarkov.Common" HintPath="$(SptServerDir)\SPTarkov.Common.dll" Private="false" />
+    <Reference Include="SPTarkov.DI" HintPath="$(SptServerDir)\SPTarkov.DI.dll" Private="false" />
+    <Reference Include="SemanticVersioning" HintPath="$(SptServerDir)\SemanticVersioning.dll" Private="false" />
+    <None Update="content\**;bundles.json;bundles\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

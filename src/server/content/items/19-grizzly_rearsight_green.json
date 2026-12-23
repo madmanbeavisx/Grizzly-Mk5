@@ -1,0 +1,25 @@
+{
+  "id": "677ca78263bc534f0b830a42",
+  "cloneFrom": "56d5a77ed2720b90418b4568",
+  "parent": "55818ac54bdc2d5b648b456e",
+  "internalName": "grizzly_rearsight_green",
+  "locales": {
+    "en": {
+      "name": "LAR Grizzly Tritium Rear Pistol Sight (Green)",
+      "shortName": "LAR Grizzly",
+      "description": "Tritium rear sight for the LAR Grizzly Win Mag .50 Action Express pistol."
+    }
+  },
+  "handbook": {
+    "categoryId": "5b5f746686f77447ec5d7708",
+    "priceRoubles": 800
+  },
+  "fleaPriceRoubles": 1200,
+  "overrideProperties": {
+    "Prefab": {
+      "path": "weapongrizzly/grizzly_rearsight_green.bundle",
+      "rcid": ""
+    },
+    "ExaminedByDefault": true
+  }
+}

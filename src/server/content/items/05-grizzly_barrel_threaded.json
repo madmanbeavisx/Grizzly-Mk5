@@ -1,0 +1,50 @@
+{
+  "id": "677c9c3105cb23362086eee2",
+  "cloneFrom": "5f3e7801153b8571434a924c",
+  "parent": "555ef6e44bdc2de9068b457e",
+  "internalName": "grizzly_barrel_threaded",
+  "locales": {
+    "en": {
+      "name": "LAR Grizzly Win Mag 152mm Threaded Barrel",
+      "shortName": "LAR Grizzly",
+      "description": "Threaded 152mm barrel for the LAR Grizzly Win Mag .50 Action Express pistol."
+    }
+  },
+  "handbook": {
+    "categoryId": "5b5f75c686f774094242f19f",
+    "priceRoubles": 5950
+  },
+  "fleaPriceRoubles": 6320,
+  "overrideProperties": {
+    "Prefab": {
+      "path": "weapongrizzly/grizzly_barrel_threaded.bundle",
+      "rcid": ""
+    },
+    "ExaminedByDefault": true,
+    "Recoil": -3.2,
+    "Ergonomics": -3.5,
+    "Velocity": -1.0,
+    "Slots": [
+      {
+        "_name": "mod_muzzle",
+        "_id": "677c9c4add6422f5514b7652",
+        "_parent": "677c9c3105cb23362086eee2",
+        "_props": {
+          "filters": [
+            {
+              "Shift": 0,
+              "Filter": [
+                "677ca04bc5fcd4555728b18c"
+              ]
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_isPlateSlot": false,
+        "_isPatronSlot": false
+      }
+    ]
+  }
+}

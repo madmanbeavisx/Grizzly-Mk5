@@ -1,0 +1,208 @@
+{
+  "manifest": [
+    {
+      "key": "weapongrizzly/grizzly_barrel_blk.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_barrel_ext.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_barrel_stainless.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_barrel_threaded.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_catch.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_compensator.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_frontsight_green.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_frontsight_red.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_frontsight_white.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_grips_blk.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_grips_gold.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_grips_oak.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_grips_rosewood.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_hammer.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_magazine_blk.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_magazine_stainless.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_rail.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_rearsight_green.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_rearsight_red.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_rearsight_white.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_receiver_blk.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_receiver_gold.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_receiver_stainless.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_suppressor.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/grizzly_trigger.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/weapon_grizzly_blk_container.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/m1911a1/client_assets.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m1911a1_1143x23_container.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m45a1_1143x23_container.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/weapon_grizzly_gold_container.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/m1911a1/client_assets.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m1911a1_1143x23_container.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m45a1_1143x23_container.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapongrizzly/weapon_grizzly_stainless_container.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/m1911a1/client_assets.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m1911a1_1143x23_container.bundle",
+        "assets/content/weapons/m1911a1/weapon_colt_m45a1_1143x23_container.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "shaders"
+      ]
+    }
+  ]
+}
