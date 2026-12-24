@@ -1,4 +1,4 @@
-MIT License
+# MIT License
 
 Copyright (c) 2025-2026 MadManBeavis
 
@@ -22,4 +22,4 @@ SOFTWARE.
 
 ---
 
-This covers the code and the item files. The models and textures (the .bundle files) are under CC BY-NC-ND 4.0, see LICENSE-MODELS.txt.
+This covers the code and the item files. The models and textures (the .bundle files) are under CC BY-NC-ND 4.0, see [LICENSE-MODELS.md](LICENSE-MODELS.md).

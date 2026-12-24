@@ -15,5 +15,5 @@ The mod is then in `src/server/bin/Release/net10.0`.
 
 ## Licence
 
-- Code and item files: MIT, see [LICENSE.txt](LICENSE.txt).
-- Models and textures (the `.bundle` files): CC BY-NC-ND 4.0, see [LICENSE-MODELS.txt](LICENSE-MODELS.txt).
+- Code and item files: MIT, see [LICENSE.md](LICENSE.md).
+- Models and textures (the `.bundle` files): CC BY-NC-ND 4.0, see [LICENSE-MODELS.md](LICENSE-MODELS.md).

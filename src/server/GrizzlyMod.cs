@@ -1,6 +1,5 @@
 using GrizzlyMk5.Model;
 using GrizzlyMk5.Spt;
-using SPTarkov.Common.Models.Logging;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Mod;
@@ -27,7 +26,7 @@ public sealed record GrizzlyMetadata : IModMetadata
 /// <summary>Registers the items and what Peacekeeper sells. It must run before SPT sets up its traders.</summary>
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration - 1)]
 public sealed class GrizzlyMod(
-    ItemRegistrar items, WeaponRegistrar weapons, PeacekeeperRegistrar peacekeeper, ISptLogger<GrizzlyMod> logger) : IOnLoad
+    ItemRegistrar items, WeaponRegistrar weapons, PeacekeeperRegistrar peacekeeper) : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
@@ -49,7 +48,6 @@ public sealed class GrizzlyMod(
         foreach (var offer in offers)
             peacekeeper.Add(offer);
 
-        logger.Success($"GRIZZLY_MK5_OK items={definitions.Count} offers={offers.Count}");
         return Task.CompletedTask;
     }
 }
