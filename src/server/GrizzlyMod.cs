@@ -13,8 +13,8 @@ public sealed record GrizzlyMetadata : IModMetadata
     public string Name { get; init; } = "LARGrizzlyWinMagMk5";
     public string Author { get; init; } = "MadManBeavis";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("3.0.0");
-    public SemanticVersioning.Range SptVersion { get; init; } = new(">=5.0.0-0 <5.0.1");
+    public SemanticVersioning.Version Version { get; init; } = new("3.0.1");
+    public SemanticVersioning.Range SptVersion { get; init; } = new(">=5.0.0-0 <5.1.0");
     public bool HasPrepatcher { get; init; }
     /// <summary>The test version of this mod has the same item IDs.</summary>
     public List<string>? Incompatibilities { get; init; } = ["com.madmanbeavis.grizzlyspike"];
