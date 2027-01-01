@@ -1,0 +1,46 @@
+{
+  "677ca700833bedda3926e5c4": {
+    "itemTplToClone": "668fe5c5f35310705d02b696",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "newName": "grizzly_magazine_blk",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag 6-Round .50 Action Express Magazine",
+        "shortName": "LAR Grizzly",
+        "description": "Standard 6-round magazine for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 2200,
+    "fleaPriceRoubles": 5100,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_magazine_blk.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "677ca70a6e112f2916489399",
+          "_max_count": 6,
+          "_name": "cartridges",
+          "_parent": "677ca700833bedda3926e5c4",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "668fe62ac62660a5d8071446",
+                  "66a0d1e0ed648d72fe064d06",
+                  "66a0d1c87d0d369e270bb9de",
+                  "66a0d1f88486c69fce00fdf6",
+                  "6a60f36fb3d057447a095aee"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

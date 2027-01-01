@@ -1,0 +1,24 @@
+{
+  "677ca165c546ba3e77379706": {
+    "itemTplToClone": "5f3e778efcd9b651187d7201",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "newName": "grizzly_grips_gold",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag Commemorative Pistol Grips (Gold)",
+        "shortName": "LAR Grizzly",
+        "description": "Commemorative pistol grips for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "handbookPriceRoubles": 4000,
+    "fleaPriceRoubles": 6750,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_grips_gold.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "677ca3e62e9e964a11a55d8e": {
+    "itemTplToClone": "669fa3f88abd2662d80eee77",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "newName": "weapon_grizzly_gold_container",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag .50 Action Express Pistol (Gold)",
+        "shortName": "LAR Grizzly",
+        "description": "The LAR Grizzly pistol was a modified Colt M1911 style pistol with oversized components designed to handle larger, more powerful cartridges than could be used in the standard-size 1911 pistol. The original prototype built by Perry Arnett was made from two Colt 1911 frames and slides cut and welded to accommodate the .45 Winchester Magnum round, with two steel doubler plates welded to the slide flats to retard the action and increase strength."
+      }
+    },
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "handbookPriceRoubles": 30000,
+    "fleaPriceRoubles": 112000,
+    "overrideProperties": {
+      "Weight": 0.48,
+      "CameraSnap": 3,
+      "HeatFactorByShot": 3.26,
+      "HeatFactorGun": 1,
+      "RecoilCamera": 0.041,
+      "RecoilDampingHandRotation": 0.85,
+      "RecoilReturnSpeedHandRotation": 2.5,
+      "RepairCost": 65,
+      "Prefab": {
+        "path": "weapongrizzly/weapon_grizzly_gold_container.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "defMagType": "677c9e00a9432b8c3a019a15",
+      "defAmmo": "668fe62ac62660a5d8071446",
+      "ammoCaliber": "Caliber127x33",
+      "Slots": [
+        {
+          "_id": "677ca48d53c46a629fe2c64e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677c9c1b5841775a87375607",
+                  "677c9c38e92069ca8c68b6e1",
+                  "677c9c3105cb23362086eee2",
+                  "677c9c0cb4a2eed292d7cada"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca489977fe3d428c34ba3",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677ca12f7599509c79311ade",
+                  "677ca165c546ba3e77379706",
+                  "67868f05ddcab8166d4e7a31",
+                  "67868f356f3797e70074d898"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca486adef49c818151c9f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677c9c6fe5cf70ff4c9e1338",
+                  "677c9fd38e377bba81c0760f",
+                  "677c9ff40e9b640153417d1a"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca483b847daadde7ddc6f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "677ca700833bedda3926e5c4",
+                  "677c9e00a9432b8c3a019a15"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca4800fc1aa3d2f252bb4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_trigger",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677c9eccdfcac18ddc7c6b5b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca47d5aa3e7fb1b742b12",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_hammer",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677c9e9d8949d89b64a3baa5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca47959a4fa4cc55fff90",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_catch",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677c9e6dc4018154af5b0599"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        },
+        {
+          "_id": "677ca476654053b9103091ec",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "677ca3e62e9e964a11a55d8e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "677ca5064c772ce35dfdbc80"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false,
+          "_isPlateSlot": false,
+          "_isPatronSlot": false
+        }
+      ]
+    },
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "m1911",
+        "Templates": [
+          "677ca3e62e9e964a11a55d8e"
+        ],
+        "Level2": 75,
+        "Level3": 100
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "677ca3edbce6f0d01e91a55f",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "Grizzly Gold",
+        "_parent": "677ca3f0ec40bca199056edc",
+        "_encyclopedia": "677ca3e62e9e964a11a55d8e",
+        "_items": [
+          {
+            "_id": "677ca3f0ec40bca199056edc",
+            "_tpl": "677ca3e62e9e964a11a55d8e"
+          },
+          {
+            "_id": "677ca4181778b6deb23f354a",
+            "_tpl": "677c9c0cb4a2eed292d7cada",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "677ca41be55ff64964a10887",
+            "_tpl": "677c9ff40e9b640153417d1a",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "677ca411679b9da9edbf3aad",
+            "_tpl": "677ca165c546ba3e77379706",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "677ca40f7f08658f3182c826",
+            "_tpl": "677ca700833bedda3926e5c4",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "677ca4144c1066d868d6dda8",
+            "_tpl": "677c9eccdfcac18ddc7c6b5b",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_trigger"
+          },
+          {
+            "_id": "677ca40b82e5fc4991c7d87e",
+            "_tpl": "677c9e9d8949d89b64a3baa5",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_hammer"
+          },
+          {
+            "_id": "677ca409492d9998410892fd",
+            "_tpl": "677c9e6dc4018154af5b0599",
+            "parentId": "677ca3f0ec40bca199056edc",
+            "slotId": "mod_catch"
+          },
+          {
+            "_id": "677ca40663bf8aabb19d3378",
+            "_tpl": "677c9d4ee9edb9191668af01",
+            "parentId": "677ca41be55ff64964a10887",
+            "slotId": "mod_sight_front"
+          },
+          {
+            "_id": "677ca400a1ddd6ac927cf0a2",
+            "_tpl": "677c9e554dde113597355fad",
+            "parentId": "677ca41be55ff64964a10887",
+            "slotId": "mod_sight_rear"
+          }
+        ]
+      }
+    ]
+  }
+}

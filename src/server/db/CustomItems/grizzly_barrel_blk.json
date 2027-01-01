@@ -1,0 +1,25 @@
+{
+  "677c9c0cb4a2eed292d7cada": {
+    "itemTplToClone": "5e81c519cb2b95385c177551",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "newName": "grizzly_barrel_blk",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag 140mm Pistol Barrel (Black)",
+        "shortName": "LAR Grizzly",
+        "description": "Standard 140mm barrel for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 3650,
+    "fleaPriceRoubles": 4120,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_barrel_blk.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 0.14
+    }
+  }
+}

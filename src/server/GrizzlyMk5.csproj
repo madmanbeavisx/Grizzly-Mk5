@@ -4,17 +4,24 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>3.0.1</Version>
+    <Version>3.1.0</Version>
     <!-- No commit ID in the DLL, so the same source always gives the same file. -->
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <SptInstallDir Condition="'$(SptInstallDir)' == ''">H:\SPT5</SptInstallDir>
     <SptServerDir>$(SptInstallDir)\SPT_Runtime</SptServerDir>
+    <!-- WTT-CommonLib 4, from your SPT folder. Without one there, a copy in artifacts/commonlib is used. -->
+    <CommonLibDir Condition="'$(CommonLibDir)' == ''">$(SptServerDir)\user\mods\WTT-ServerCommonLib</CommonLibDir>
+    <CommonLibDir Condition="!Exists('$(CommonLibDir)')">$(MSBuildProjectDirectory)\..\..\artifacts\commonlib\WTT-ServerCommonLib</CommonLibDir>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="SPTarkov.Server.Core" HintPath="$(SptServerDir)\SPTarkov.Server.Core.dll" Private="false" />
     <Reference Include="SPTarkov.Common" HintPath="$(SptServerDir)\SPTarkov.Common.dll" Private="false" />
     <Reference Include="SPTarkov.DI" HintPath="$(SptServerDir)\SPTarkov.DI.dll" Private="false" />
     <Reference Include="SemanticVersioning" HintPath="$(SptServerDir)\SemanticVersioning.dll" Private="false" />
-    <None Update="content\**;bundles.json;bundles\**" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="WTT-ServerCommonLib" HintPath="$(CommonLibDir)\WTT-ServerCommonLib.dll" Private="false" />
+    <None Update="db\**;bundles.json;bundles\**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+  <Target Name="CheckCommonLib" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(CommonLibDir)\WTT-ServerCommonLib.dll')" Text="Install WTT-CommonLib 4 in $(SptInstallDir), or pass -p:CommonLibDir=(its folder)." />
+  </Target>
 </Project>

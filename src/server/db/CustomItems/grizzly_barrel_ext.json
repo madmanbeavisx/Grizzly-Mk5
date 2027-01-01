@@ -1,0 +1,28 @@
+{
+  "677c9c1b5841775a87375607": {
+    "itemTplToClone": "5f3e7801153b8571434a924c",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "newName": "grizzly_barrel_ext",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag 165mm Extended Pistol Barrel",
+        "shortName": "LAR Grizzly",
+        "description": "Extended 165mm pistol barrel for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 5650,
+    "fleaPriceRoubles": 6120,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_barrel_ext.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Recoil": -3.5,
+      "Ergonomics": -3.5,
+      "CenterOfImpact": 0.29,
+      "Velocity": -0.95
+    }
+  }
+}

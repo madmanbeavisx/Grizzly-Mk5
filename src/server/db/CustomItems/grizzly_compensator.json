@@ -1,0 +1,35 @@
+{
+  "677ca2211cbf2a608adfc741": {
+    "itemTplToClone": "5a7ad0c451dfba0013379712",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "newName": "grizzly_compensator",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag .50 AE Custom Compensator",
+        "shortName": "LAR Grizzly",
+        "description": "A custom compensator for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f724186f77447ed5636ad",
+    "handbookPriceRoubles": 6700,
+    "fleaPriceRoubles": 12100,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_compensator.bundle",
+        "rcid": ""
+      },
+      "muzzleModType": "conpensator",
+      "Weight": 0.115,
+      "DurabilityBurnModificator": 0.98,
+      "Ergonomics": -2,
+      "Accuracy": 1,
+      "Recoil": -11.5,
+      "HeatFactor": 0.99,
+      "Loudness": 1,
+      "ConflictingItems": [
+        "677ca04bc5fcd4555728b18c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "677c9e9d8949d89b64a3baa5": {
+    "itemTplToClone": "5f3e76d86cda304dcc634054",
+    "parentId": "5a74651486f7744e73386dd1",
+    "newName": "grizzly_hammer",
+    "locales": {
+      "en": {
+        "name": "LAR Grizzly Win Mag Hammer",
+        "shortName": "LAR Grizzly",
+        "description": "Standard hammer for the LAR Grizzly Win Mag .50 Action Express pistol."
+      }
+    },
+    "handbookParentId": "5b5f74cc86f77447ec5d770a",
+    "handbookPriceRoubles": 550,
+    "fleaPriceRoubles": 1052,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapongrizzly/grizzly_hammer.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true
+    }
+  }
+}
